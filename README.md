@@ -25,5 +25,4 @@ I enjoy working across the full stack — from designing high-performance backen
 • FinTech  
 
 <br>📫 Let’s connect:<br>
-• LinkedIn: https://www.linkedin.com/in/thanh-vinh-tong-b02b5016b/  
 • Portfolio: https://vincent-tong.vercel.app/  
